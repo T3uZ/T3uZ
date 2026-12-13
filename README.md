@@ -19,6 +19,11 @@
 Eu construo sistemas web e apps, com foco em código testado e bem documentado.
 Uso PHP e Laravel no servidor, Vue 3 e Inertia nas telas e Kotlin nos apps Android.
 
+## Empresa
+
+- **Icore Soluções**
+- Perfil: `icore_solucoes`
+
 ## Stack por área
 
 | Área | Tecnologias |
